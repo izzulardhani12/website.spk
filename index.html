@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SPK Profile Matching</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <i class="fa-solid fa-chart-line"></i>
+            </div>
+
+            <span>SPK Profile Matching</span>
+
+        </div>
+
+        <ul class="menu">
+
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#materi">Materi</a></li>
+            <li><a href="#kalkulator">Kalkulator</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="beranda">
+
+        <div class="badge">
+            ✨ Sistem Pendukung Keputusan — Materi 10
+        </div>
+
+        <h1>
+            Metode
+            <span>Profile Matching</span>
+        </h1>
+
+        <p class="hero-text">
+
+            Pelajari teori, rumus, langkah-langkah Profile Matching,
+            serta hitung hasil perankingan secara otomatis
+            dengan tampilan modern dan profesional.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#kalkulator" class="btn-primary">
+                <i class="fa-solid fa-calculator"></i>
+                Kalkulator Cepat
+            </a>
+
+            <a href="#materi" class="btn-secondary">
+                Baca Materi
+            </a>
+
+        </div>
+
+        <!-- BIODATA -->
+        <div class="profile-card">
+
+            <div class="profile-icon">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <div>
+
+                <h3>Muhammad Izzul Aulia Ardani</h3>
+
+                <p>
+                    NIM 231011400265 —
+                    Teknik Informatika,
+                    Universitas Pamulang
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FITUR -->
+    <section class="fitur-section">
+
+        <div class="fitur-card">
+
+            <div class="fitur-icon">
+                <i class="fa-solid fa-book-open"></i>
+            </div>
+
+            <h3>Materi Lengkap</h3>
+
+            <p>
+                Pengertian, tujuan,
+                langkah-langkah,
+                rumus Profile Matching,
+                tabel konversi GAP,
+                serta studi kasus.
+            </p>
+
+        </div>
+
+        <div class="fitur-card">
+
+            <div class="fitur-icon">
+                <i class="fa-solid fa-calculator"></i>
+            </div>
+
+            <h3>Kalkulator Otomatis</h3>
+
+            <p>
+                Input data alternatif dan
+                dapatkan hasil perhitungan
+                dalam hitungan detik.
+            </p>
+
+        </div>
+
+        <div class="fitur-card">
+
+            <div class="fitur-icon">
+                <i class="fa-solid fa-ranking-star"></i>
+            </div>
+
+            <h3>Perankingan</h3>
+
+            <p>
+                Menampilkan ranking
+                berdasarkan nilai akhir
+                secara otomatis.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- MATERI -->
+    <section id="materi" class="section">
+
+        <h2 class="section-title">
+            Materi Profile Matching
+        </h2>
+
+        <div class="glass-card">
+
+            <h3>Pengertian</h3>
+
+            <p>
+                Profile Matching adalah metode dalam Sistem Pendukung Keputusan (SPK) yang digunakan untuk menentukan tingkat kecocokan antara profil individu atau alternatif dengan profil ideal yang telah ditetapkan. Metode ini bekerja dengan membandingkan setiap nilai kriteria yang dimiliki alternatif terhadap nilai standar (target), kemudian menghitung selisih atau gap di antara keduanya. Semakin kecil nilai gap yang dihasilkan, maka semakin tinggi tingkat kesesuaian alternatif tersebut dengan profil yang diharapkan.
+            </p>
+
+            <br>
+
+            <h3>Rumus Utama</h3>
+
+            <div class="rumus-box">
+                GAP = Nilai Aktual - Nilai Target
+            </div>
+
+            <div class="rumus-box">
+                NCF = Σ Core Factor / Jumlah Core Factor
+            </div>
+
+            <div class="rumus-box">
+                NSF = Σ Secondary Factor / Jumlah Secondary Factor
+            </div>
+
+            <div class="rumus-box">
+                Nilai Akhir = (60% × NCF) + (40% × NSF)
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- KALKULATOR -->
+    <section id="kalkulator" class="section">
+
+        <h2 class="section-title">
+            Kalkulator Profile Matching
+        </h2>
+
+        <div class="glass-card">
+
+            <h3>Nilai Target</h3>
+
+            <div class="target-group">
+
+                <input type="number" id="t1" value="5">
+                <input type="number" id="t2" value="5">
+                <input type="number" id="t3" value="4">
+                <input type="number" id="t4" value="4">
+                <input type="number" id="t5" value="5">
+
+            </div>
+
+            <p class="keterangan">
+
+                Core Factor :
+                C1, C2, C5
+
+                <br>
+
+                Secondary Factor :
+                C3, C4
+
+            </p>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Nama</th>
+                        <th>C1</th>
+                        <th>C2</th>
+                        <th>C3</th>
+                        <th>C4</th>
+                        <th>C5</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="dataTable">
+
+                    <tr>
+
+                        <td><input value="Andi"></td>
+                        <td><input value="5"></td>
+                        <td><input value="4"></td>
+                        <td><input value="4"></td>
+                        <td><input value="4"></td>
+                        <td><input value="5"></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td><input value="Budi"></td>
+                        <td><input value="4"></td>
+                        <td><input value="5"></td>
+                        <td><input value="5"></td>
+                        <td><input value="4"></td>
+                        <td><input value="4"></td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td><input value="Citra"></td>
+                        <td><input value="5"></td>
+                        <td><input value="5"></td>
+                        <td><input value="4"></td>
+                        <td><input value="5"></td>
+                        <td><input value="5"></td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+            <div class="button-group">
+
+                <button onclick="tambahBaris()">
+
+                    <i class="fa-solid fa-plus"></i>
+                    Tambah Data
+
+                </button>
+
+                <button onclick="hitung()">
+
+                    <i class="fa-solid fa-calculator"></i>
+                    Hitung SPK
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- HASIL -->
+    <section class="section">
+
+        <div id="hasil"></div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="tentang">
+
+        <h3>SPK Profile Matching</h3>
+
+        <p>
+            Dibuat Oleh Muhammad Izzul Aulia Ardani
+        </p>
+
+        <p>
+            NIM 231011400265
+        </p>
+
+        <p>
+            Teknik Informatika - Universitas Pamulang
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
